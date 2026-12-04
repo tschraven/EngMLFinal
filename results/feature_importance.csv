@@ -1,0 +1,9 @@
+Feature,Gain_Importance_Pct,Perm_Importance_Mean,Perm_Importance_Std
+Env_BPFI_Amp,21.96,0.3022,0.0231
+Env_BPFO_Amp,20.77,0.2561,0.0242
+I2_Mean,24.58,0.1994,0.018
+I1_Mean,30.82,0.0,0.0
+Vib_Kurtosis,0.95,0.0,0.0
+Vib_RMS,0.65,0.0,0.0
+FFT_Dom_Amp,0.28,0.0,0.0
+Operating_Condition_N15_M07_F10,0.0,0.0,0.0

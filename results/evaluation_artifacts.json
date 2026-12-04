@@ -1,0 +1,124 @@
+{
+  "class_names": [
+    "Healthy",
+    "Inner Race",
+    "Mixed Fault",
+    "Outer Race"
+  ],
+  "selected_features": [
+    "I1_Mean",
+    "I2_Mean",
+    "Vib_RMS",
+    "Vib_Kurtosis",
+    "FFT_Dom_Amp",
+    "Env_BPFO_Amp",
+    "Env_BPFI_Amp",
+    "Operating_Condition_N15_M07_F10"
+  ],
+  "confusion_matrices": {
+    "Baseline SVM (RBF)": [
+      [
+        64,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        64,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        63,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        64
+      ]
+    ],
+    "Random Forest (200)": [
+      [
+        64,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        64,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        63,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        64
+      ]
+    ],
+    "Full XGBoost": [
+      [
+        64,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        64,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        62,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        64
+      ]
+    ],
+    "XGBoost + RFE (Top 8)": [
+      [
+        64,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        64,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        62,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        64
+      ]
+    ]
+  }
+}

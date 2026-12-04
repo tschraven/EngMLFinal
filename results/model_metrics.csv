@@ -1,0 +1,5 @@
+Model,Features,Train_Time_s,Train_Acc,CV_Acc_Mean,CV_Acc_Std,Test_Acc,Log_Loss,Macro_F1,Mixed_F1,Latency_ms
+Baseline SVM (RBF),16,1.967,100.0,100.0,0.0,100.0,0.0091,1.0,1.0,0.0264
+Random Forest (200),16,1.58,100.0,100.0,0.0,100.0,0.0063,1.0,1.0,0.3529
+Full XGBoost,16,0.542,100.0,100.0,0.0,99.61,0.0069,0.9961,0.992,0.0173
+XGBoost + RFE (Top 8),8,0.375,100.0,100.0,0.0,99.61,0.0069,0.9961,0.992,0.0145
